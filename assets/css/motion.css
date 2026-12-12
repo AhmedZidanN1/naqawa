@@ -1,0 +1,11 @@
+/* scroll-driven motion layer — naqawa character */
+#sprog{position:fixed;inset-inline:0;top:0;height:3px;z-index:60;background:transparent;pointer-events:none}
+#sprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:right center;transition:width .08s linear}
+[data-motion] .rv{opacity:0;transform:translate3d(0,20px,0) scale(.98);transition:opacity 1.2s cubic-bezier(.2,.8,.2,1),transform 1.2s cubic-bezier(.2,.8,.2,1);will-change:opacity,transform}
+[data-motion] .rv.in{opacity:1;transform:none}
+html[data-motion="11"] .card img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+html[data-motion="11"] .card{backdrop-filter:blur(2px)} html[data-motion="11"] .hero:before{content:"";position:absolute;inset:-20% -10% auto;height:60%;background:radial-gradient(50% 60% at 50% 40%,var(--glow),transparent 70%);filter:blur(30px)}
+@media (prefers-reduced-motion: reduce){
+  [data-motion] .rv{opacity:1!important;transform:none!important;clip-path:none!important}
+  html[data-motion="11"] *{animation:none!important}
+}
