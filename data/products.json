@@ -1,25 +1,6 @@
 {
  "products": [
   {
-   "name": "مجموعة عناية ثلاثية الخطوات للبشرة المعرضة للحبوب",
-   "cat": "beauty",
-   "sub": "عناية بالبشرة",
-   "price_egp": 770,
-   "price_usd": 14.19,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/three-step-acne-prone-skincare-set.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "مجموعة عناية ثلاثية الخطوات للبشرة المعرضة للحبوب. قطعة من قسم عناية بالبشرة، بسعر بالجنيه المصري، وبنأكد التوفر والشحن حسب المحافظة قبل التنفيذ.",
-   "mode": "hybrid",
-   "alt": "مجموعة عناية ثلاثية الخطوات للبشرة المعرضة للحبوب — عناية بالبشرة من متجر naqawa",
-   "slug": "three-step-acne-prone-skincare-set"
-  },
-  {
    "name": "أمبولات مركزة ضد التجاعيد",
    "cat": "beauty",
    "sub": "عناية بالبشرة",
