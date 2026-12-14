@@ -1,25 +1,6 @@
 {
  "products": [
   {
-   "name": "مجموعة عناية بفيتامين سي للتصبغات",
-   "cat": "beauty",
-   "sub": "عناية بالبشرة",
-   "price_egp": 720,
-   "price_usd": 13.27,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/vitamin-c-skincare-set-pigmentation.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "مجموعة عناية بفيتامين سي للتصبغات — بنعرضها بصور من المنتج نفسه، وبنسألك على المقاس أو اللون اللي تحتاجه قبل ما نأكد الطلب.",
-   "mode": "hybrid",
-   "alt": "مجموعة عناية بفيتامين سي للتصبغات — عناية بالبشرة من متجر naqawa",
-   "slug": "vitamin-c-skincare-set-pigmentation"
-  },
-  {
    "name": "مجموعة عناية ثلاثية الخطوات للبشرة المعرضة للحبوب",
    "cat": "beauty",
    "sub": "عناية بالبشرة",
