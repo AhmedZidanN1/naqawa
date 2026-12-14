@@ -474,6 +474,27 @@
    "mode": "hybrid",
    "slug": "basin-popup-drain",
    "alt": "سدادة حوض معدنية — مستلزمات حمام من متجر naqawa"
+  },
+  {
+   "name": "طقم فوط ٦ منتج",
+   "cat": "bath",
+   "sub": "مستلزمات حمام",
+   "price_egp": 1654,
+   "price_usd": 30.48,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/towel-set-6-piece.webp",
+   "sizes": [],
+   "colors": [
+    "رمادي"
+   ],
+   "desc": "طقم ٦ فوط قطن: ٢ فوط حمام و٢ فوط إيد و٢ فوط وش، ناعم وبيمتص المية كويس.",
+   "mode": "hybrid",
+   "slug": "towel-set-6-piece",
+   "alt": "طقم فوط ٦ منتج — مستلزمات حمام من متجر naqawa"
   }
  ],
  "hero": [
