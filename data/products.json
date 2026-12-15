@@ -1,25 +1,6 @@
 {
  "products": [
   {
-   "name": "أمبولات مركزة ضد التجاعيد",
-   "cat": "beauty",
-   "sub": "عناية بالبشرة",
-   "price_egp": 360,
-   "price_usd": 6.64,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/anti-wrinkle-concentrated-ampoules.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "أمبولات مركزة ضد التجاعيد — ضمن عناية بالبشرة. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
-   "mode": "hybrid",
-   "slug": "anti-wrinkle-concentrated-ampoules",
-   "alt": "أمبولات مركزة ضد التجاعيد — عناية بالبشرة من متجر naqawa"
-  },
-  {
    "name": "طقم فرش مكياج 33 قطعة",
    "cat": "beauty",
    "sub": "عناية بالبشرة",
